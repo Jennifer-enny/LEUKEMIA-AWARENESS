@@ -1,0 +1,54 @@
+PROMPT FOR GENERATING LEUKEMIA AWARENESS WEBSITE SITEMAP
+
+Please generate a comprehensive XML sitemap for a leukemia awareness educational website with the following structure and pages:
+
+Website: Leukemia Awareness Portal
+Purpose: Educational resource about leukemia, early detection, and support
+
+Main Pages:
+1. Home (index.html) - Introduction to Leukemia
+   - Overview of leukemia as a blood cancer
+   - Importance of early detection
+   - Website purpose and objectives
+
+2. Types of Leukemia (types.html)
+   - Classification of leukemia types
+   - Characteristics of each type
+   - Statistics and prevalence
+
+3. Causes & Risk Factors (causes.html)
+   - Genetic mutations
+   - Radiation exposure
+   - Chemical exposure
+   - Cancer treatment history
+   - Risk factors and prevention measures
+
+4. Symptoms & Diagnosis (symptoms.html)
+   - Common symptoms of leukemia
+   - Early warning signs
+   - Diagnostic procedures
+   - Medical tests and examinations
+
+5. Treatment & Support (treatment.html)
+   - Treatment options
+   - Chemotherapy and other therapies
+   - Support resources
+   - Recovery and management
+
+Additional Resources:
+- Images folder: Contains educational illustrations and diagrams
+- JavaScript files: Interactive features and functionality
+- Styling: Responsive CSS design
+
+Requirements for the Sitemap:
+- Include all main pages with proper URLs
+- Add priority levels (Home: 1.0, Main sections: 0.8, Internal resources: 0.6)
+- Set appropriate change frequency (Home: weekly, Main pages: monthly, Others: as needed)
+- Include last modified dates
+- Format in standard XML sitemap format
+- Ensure all URLs are relative to the root domain
+- Make it mobile-friendly and SEO-optimized
+
+Output Format: Valid XML sitemap that can be placed in the root directory as sitemap.xml
+
+Please generate this sitemap following W3C standards and XML sitemap protocol guidelines.
